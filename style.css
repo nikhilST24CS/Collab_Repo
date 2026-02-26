@@ -1,3 +1,19 @@
 body{
     background-color:lightgreen;
 }
+div{
+    background-color:lightblue;
+    border: 2px solid black;
+    padding: 20px;
+    height: 200px;
+    width: 400px;
+    margin: 50px auto;
+}
+h1{
+    color: crimson;
+    text-align: center;
+}
+p{
+    font-size: 18px;
+    color: darkblue;
+}
