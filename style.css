@@ -1,6 +1,6 @@
 
 div{
-    background-color:lightblue;
+    background-color:rgb(156, 223, 245);
 
     padding: 20px;
     height: 200px;
@@ -17,3 +17,15 @@ p{
     font-size: 18px;
     color: darkblue;
 }
+.box{
+    background-color: rgb(242, 254, 153);
+    padding: 10px;
+    border-radius: 5px;
+    margin: auto;
+}
+h2{
+    color: darkred;
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+}
+
