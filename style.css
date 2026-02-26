@@ -1,17 +1,17 @@
-body{
-    background-color:lightgreen;
-}
+
 div{
     background-color:lightblue;
-    border: 2px solid black;
+
     padding: 20px;
     height: 200px;
     width: 400px;
     margin: 50px auto;
+    border-radius: 10px;
 }
-h1{
+h2{
     color: crimson;
     text-align: center;
+    font-family: Arial, sans-serif;
 }
 p{
     font-size: 18px;
